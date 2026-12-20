@@ -3,7 +3,7 @@ Space engineer (MSc Space Engineering, Politecnico di Milano) focused on propuls
 
 **Selected projects**
 - [PropArt: 100 N HTP/RP-1 bipropellant engine](https://github.com/giordano-grillo/HTP-RP-1-Bipropellant-Thruster): blowdown feed model, Monte Carlo on injector tolerances
-- [Microgravity sounding rocket](link): 3-DoF trajectory and wind dispersion analysis
+- [Microgravity sounding rocket](https://github.com/giordano-grillo/Two-Stage-Sounding-Rocket-for-Microgravity-Experiments): 3-DoF trajectory and wind dispersion analysis
 - [Spacecraft ADCS simulation](link): Simulink model of detumbling, slew and Earth pointing
 
 **Tools:** MATLAB/Simulink, Python, NASA CEA, ANSYS, OpenFOAM, Nastran, Patran
