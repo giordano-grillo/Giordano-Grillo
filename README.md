@@ -6,5 +6,6 @@ Space engineer (MSc Space Engineering, Politecnico di Milano) focused on propuls
 - [Microgravity sounding rocket](link): 3-DoF trajectory and wind dispersion analysis
 - [Spacecraft ADCS simulation](link): Simulink model of detumbling, slew and Earth pointing
 
-**Tools:** MATLAB/Simulink, Python, NASA CEA, ANSYS, OpenFOAM
+**Tools:** MATLAB/Simulink, Python, NASA CEA, ANSYS, OpenFOAM, Nastran, Patran
+
 [LinkedIn](https://linkedin.com/in/giordano-grillo)
